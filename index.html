@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   HobbyConnect | Khám phá
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="studentbar">HobbyConnect · Nguyễn Thanh Hải · MSSV 25050017 · Thiết kế Web </div>
+  <header>
+   <a class="brand" href="#discover">
+    <i>
+     H
+    </i>
+    hobby
+    <span>
+     connect.
+    </span>
+   </a>
+   <nav>
+    <a href="#discover">
+     Khám phá
+    </a>
+    <a href="#community">
+     Cộng đồng
+    </a>
+    <a href="#lab">
+     Trải nghiệm
+    </a>
+    <a href="#favorites">
+     Yêu thích
+    </a>
+   </nav>
+   <button id="account">Đăng nhập</button><a aria-label="Nhóm của tôi" class="profile" href="#community">
+    Nhóm của tôi
+    <b id="groupCount">
+     0
+    </b>
+   </a>
+   <button aria-label="Đổi chế độ sáng tối" id="theme">
+    ◐ Giao diện
+   </button>
+  </header>
+  <main>
+   <section id="discover">
+    <div class="hero">
+     <div class="eyebrow">
+      KHÁM PHÁ ĐAM MÊ / 01
+     </div>
+     <h1>
+      Tìm điều bạn yêu.
+      <br/>
+      Gặp người cùng đam mê.
+     </h1>
+     <p>
+      Một không gian dành cho những điều khiến cuộc sống thú vị hơn.
+     </p>
+     <a class="heroLink" href="#collection">
+      Khám phá bộ sưu tập ↓
+     </a>
+     <a class="heroLink secondary" href="#lab">
+      Tìm đam mê của bạn ↗
+     </a>
+    </div>
+    <div class="inspiration"><div><span class="tag">HOBBY LAB</span><h3>Thử một điều mới hôm nay</h3><p>Khám phá sở thích qua những trải nghiệm nhỏ.</p><a href="#lab">Bắt đầu trải nghiệm →</a></div><div class="artstrip"><img src="images/camera.jpg" alt="Nhiếp ảnh"><img src="images/art.jpg" alt="Hội họa"><img src="images/music.jpg" alt="Âm nhạc"></div></div><div class="sectionhead" id="collection">
+     <div>
+      <span class="tag">
+       BỘ SƯU TẬP SỞ THÍCH
+      </span>
+      <h2>
+       Khám phá thế giới của bạn
+      </h2>
+     </div>
+     <p aria-live="polite" id="resultCount">
+     </p>
+    </div>
+    <div class="tools">
+     <input aria-label="Tìm kiếm sở thích" id="search" placeholder="Tìm kiếm sở thích..."/>
+     <select aria-label="Danh mục" id="filter">
+      <option value="all">
+       Tất cả danh mục
+      </option>
+      <option>
+       Khám phá
+      </option>
+      <option>
+       Sáng tạo
+      </option>
+      <option>
+       Giải trí
+      </option>
+     </select>
+    </div>
+    <div class="chips" id="chips">
+     <button class="active" data-cat="all">
+      Tất cả
+     </button>
+     <button data-cat="Khám phá">
+      Khám phá
+     </button>
+     <button data-cat="Sáng tạo">
+      Sáng tạo
+     </button>
+     <button data-cat="Giải trí">
+      Giải trí
+     </button>
+    </div>
+    <div class="grid" id="cards">
+    </div>
+   </section>
+   <section id="community">
+    <span class="tag">
+     KẾT NỐI &amp; CHIA SẺ
+    </span>
+    <h2>
+     Cộng đồng của tôi
+    </h2>
+    <p>
+     Bài viết cộng đồng:
+     <b id="postCount">
+      0
+     </b>
+    </p>
+    <p aria-live="polite" id="joined">
+    </p>
+    <div class="panel">
+     <h3>
+      Chia sẻ sở thích
+     </h3>
+     <form id="postForm">
+      <label for="author">
+       Tên hiển thị
+      </label>
+      <input id="author" readonly maxlength="50" placeholder="Tên hiển thị" required=""/>
+      <label for="message">
+       Nội dung chia sẻ
+      </label>
+      <textarea id="message" maxlength="500" placeholder="Bạn muốn chia sẻ điều gì?" required=""></textarea>
+      <small id="charCount">
+       0 / 500 ký tự
+      </small>
+      <button>
+       Đăng bài ↗
+      </button>
+     </form>
+    </div>
+    <div id="posts">
+    </div>
+   </section>
+   <section hidden="" id="lab">
+    <span class="tag">
+     HOBBY LAB / 02
+    </span>
+    <h2>
+     Mỗi ngày, một khám phá mới.
+    </h2>
+    <p>
+     Thử một điều khác biệt theo cách của bạn.
+    </p>
+    <div class="labgrid">
+     <article class="panel quiz">
+      <span class="tag">
+       01 / TRẮC NGHIỆM
+      </span>
+      <h3>
+       Sở thích nào hợp với bạn?
+      </h3>
+      <form id="quiz">
+       <div id="questions">
+       </div>
+       <button>
+        Khám phá kết quả
+       </button>
+      </form>
+      <p aria-live="polite" id="quizResult">
+      </p>
+     </article>
+     <article class="panel">
+      <span class="tag">
+       02 / VÒNG QUAY
+      </span>
+      <h3>
+       Hôm nay làm gì?
+      </h3>
+      <div class="wheelwrap">
+       <div class="pointer">
+        ▼
+       </div>
+       <div aria-hidden="true" id="wheel">
+       </div>
+      </div>
+      <button class="action" id="spin">
+       Quay khám phá
+      </button>
+      <div aria-live="polite" id="spinResult"></div>
+     </article>
+     <article class="panel daily">
+      <span class="tag">
+       03 / THỬ THÁCH
+      </span>
+      <h3>
+       Một khoảnh khắc cho đam mê
+      </h3>
+      <p id="dailyText">
+      </p>
+      <button class="action" id="complete">
+       Đánh dấu hoàn thành
+      </button>
+      <p aria-live="polite" id="dailyStatus">
+      </p>
+      <h4>
+       Huy hiệu của bạn
+      </h4>
+      <div id="badges">
+      </div>
+     </article>
+    </div>
+   </section>
+   <section hidden="" id="favorites">
+    <span class="tag">
+     YOUR COLLECTION / 03
+    </span>
+    <h2>
+     Bộ sưu tập của bạn
+    </h2>
+    <p>
+     Lưu những điều bạn muốn khám phá.
+    </p>
+    <div class="grid" id="savedCards">
+    </div>
+   </section>
+  <section id="accountPage" hidden>
+<div class="accountShell">
+<aside class="accountArt"><span class="accountKicker">HOBBYCONNECT / COMMUNITY</span><h2 class="login-title">Khám phá đi&#7873;u bạn yêu thích.</h2><p>Một không gian để tìm cảm hứng và lưu lại những sở thích của bạn.</p><div class="accountCollage">
+    <img src="images/travel.jpg" alt="Du lịch">
+    <img src="images/camera.jpg" alt="Nhiếp ảnh">
+    <img src="images/art.jpg" alt="Hội họa">
+</div><small>Khám phá · Sáng tạo · Kết nối</small></aside>
+<div class="panel accountPanel"><span class="tag">TÀI KHOẢN CỦA BẠN</span><h2>Chào mừng bạn!</h2><p id="authStatus" role="status"></p>
+<div id="guest"><div class="authTabs" aria-label="Chọn phương thức"><button type="button" id="showLogin" aria-pressed="true">Đăng nhập</button><button type="button" id="showRegister" aria-pressed="false">Đăng ký</button></div>
+<form id="loginForm"><label for="email">Email</label><input id="email" type="email" autocomplete="username" placeholder="Email của bạn" required><label for="password">Mật khẩu</label><input id="password" type="password" autocomplete="current-password" required minlength="6" placeholder="Nhập mật khẩu"><button type="button" id="reset">Quên mật khẩu?</button><button type="submit">Đăng nhập</button></form>
+<form id="registerForm" hidden><label for="newName">Tên hiển thị</label><input id="newName" maxlength="50" required autocomplete="nickname"><label for="newEmail">Email</label><input id="newEmail" type="email" required autocomplete="username"><label for="newPassword">Mật khẩu mới</label><input id="newPassword" type="password" minlength="6" required autocomplete="new-password" placeholder="Ít nhất 6 ký tự"><button type="submit">Tạo tài khoản</button></form>
+<div class="authOr">hoặc tiếp tục với</div><button type="button" id="google"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2l6.6 5.1c3.9-3.6 6.1-8.8 6.1-15z"/><path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.1 1.9-6.9 1.9-5.3 0-9.8-3.6-11.4-8.4l-6.8 5.3A20 20 0 0 0 24 44z"/><path fill="#FBBC05" d="M12.6 27.5a12 12 0 0 1 0-7l-6.8-5.3a20 20 0 0 0 0 17.6z"/><path fill="#EA4335" d="M24 12.1c3 0 5.7 1 7.8 3l5.9-5.9A19.2 19.2 0 0 0 24 4 20 20 0 0 0 5.8 15.2l6.8 5.3c1.6-4.8 6.1-8.4 11.4-8.4z"/></svg> Tiếp tục với Google</button>
+<p class="authHint"> Face ID có thể hỗ trợ tự động điền mật khẩu đã lưu trên thiết bị tương thích.</p></div>
+<div id="member" hidden><h3 id="memberName"></h3><p id="memberEmail"></p><p id="memberGroups"></p><button id="logout">Đăng xuất</button></div>
+<div id="qrArea"><img id="qrImage" src="images/website-qr.png" alt="QR truy cập HobbyConnect" width="140" height="140"><div><h3>Mở trên điện thoại</h3><p>Quét bằng camera để truy cập HobbyConnect.</p><a href="https://hobbyconnect-vn.web.app">hobbyconnect-vn.web.app</a><small>QR chỉ mở website, không tự đăng nhập.</small></div></div>
+</div></div></section></main>
+  <footer>
+   hobbyconnect.
+   <span>
+    © 2026 · HobbyConnect
+   </span>
+  </footer>
+  <script defer src="script.js">
+  </script>
+ </body><!-- Popup chúc mừng vòng quay -->
+<div id="rewardPopup" class="rewardPopup">
+    <div class="rewardCard"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="rewardHeading">
+
+        <button id="closeReward" class="closeReward"
+                aria-label="Đóng">×</button>
+
+        <div class="rewardTrophy">🏆</div>
+
+        <h2 id="rewardHeading">CHÚC MỪNG!</h2>
+        <p>Hôm nay bạn sẽ khám phá</p>
+
+        <img id="rewardImage" alt="">
+
+        <h3 id="rewardName"></h3>
+        <p id="rewardDesc"></p>
+
+        <button id="acceptReward">
+            Tuyệt vời!
+        </button>
+    </div>
+</div>
+
+<div id="confettiLayer" aria-hidden="true"></div>
+</html>
